@@ -4,6 +4,7 @@ atop
 axel
 bash
 bento4
+bind9-dnsutils
 bmon
 bsdextrautils
 build-essential
@@ -14,6 +15,7 @@ ffmpeg
 git
 htop
 iftop
+iputils-ping
 jq
 less
 mediainfo
