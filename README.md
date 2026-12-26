@@ -1,6 +1,7 @@
 widefrog docker image
 ---------------------
-Ready-made docker image of widefrog tool by user `2nHxWW6GkN1l916N3ayz8HQoi` from ["forum.videohelp.com"](https://forum.videohelp.com/threads/414548-drm-free-content-batch-downloader-widefrog).
+Ready-made docker image of widefrog tool by user `2nHxWW6GkN1l916N3ayz8HQoi` from ["forum.videohelp.com"](https://forum.videohelp.com/threads/414548-drm-free-content-batch-downloader-widefrog).  
+The `widefrog` code is there: https://github.com/mycodedoesnotcompile2/widefrog_fork
 
 Features
 --------
